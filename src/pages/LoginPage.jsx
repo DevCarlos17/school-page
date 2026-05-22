@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import styles from './LoginPage.module.css'
-import heroBg from '../assets/hero-bg3.jpg'
+import heroBg from '../assets/hero-bg3.webp'
 import logo from '../assets/logo.png'
 
 function LoginPage() {

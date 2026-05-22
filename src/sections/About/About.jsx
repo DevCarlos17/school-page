@@ -1,5 +1,5 @@
 import styles from './About.module.css'
-import groupImg from '../../assets/about-group.png'
+import groupImg from '../../assets/about-group.webp'
 
 const HIGHLIGHTS = [
   'Excelencia académica',

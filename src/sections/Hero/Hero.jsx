@@ -2,9 +2,9 @@ import { useState, useEffect } from 'react'
 import { useLenis } from 'lenis/react'
 import styles from './Hero.module.css'
 import bg1 from '../../assets/hero-bg.webp'
-import bg2 from '../../assets/hero-bg2.jpg'
-import bg3 from '../../assets/hero-bg3.jpg'
-import bg4 from '../../assets/hero-bg4.jpg'
+import bg2 from '../../assets/hero-bg2.webp'
+import bg3 from '../../assets/hero-bg3.webp'
+import bg4 from '../../assets/hero-bg4.webp'
 
 const images = [bg1, bg2, bg3, bg4]
 

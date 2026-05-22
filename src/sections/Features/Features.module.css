@@ -1,0 +1,42 @@
+.features {
+  background: var(--color-dark);
+  padding: var(--section-padding);
+}
+
+.grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.card {
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.cardDesc {
+  color: #aaa;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
